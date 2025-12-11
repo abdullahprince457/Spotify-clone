@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital@1&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: antiquewhite;
+}
+nav{
+    font-family: monospace  ;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    color: white;
+    height: 44px;
+    background-color: black;
+}
+.brand img{
+    width: 48px;
+    padding: 0 8px;
+    
+}
+.brand{
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+.container{
+    min-height: 65vh;
+    background-color: black;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    margin: 23px auto;
+    width: 70%;
+    border-radius: 15px;
+    padding: 35px;
+    background-image: url(./data/bg.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+nav ul li{
+    padding: 0 12px;
+}
+.bottom{
+    position: sticky;
+    height: 100px;
+    background-color: black;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    flex-direction: column;
+    
+}
+div .songItems img{
+    width: 50px;
+    height: 50px;
+    margin: 0 px;
+    border-radius: 34px;
+}
+.songItems{
+    height: 50px;
+    display: flex;
+    background-color: white;
+    width: 80%;
+    color: black;
+    margin: 12px 0;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 34px;
+}
+.imageContainer{
+    /* padding: 50px; */
+    margin-top: 50px;
+}
+.icons{
+    margin-top: 14px;
+
+}
+.icons i{
+    cursor: pointer;
+}
+#myProgressBar{
+    text-align: center;
+    width: 75vw;
+    cursor: pointer;
+}
+.timesStamp{
+    margin: 0 17px;
+
+}
+.timesStamp i {
+    cursor: pointer;
+}
+.song-Info{
+    position: absolute;
+    left: 10vw;
+}
+.song-Info img {
+    opacity: 0;
+    transition: opacity 0.5s ease-in;
+}
